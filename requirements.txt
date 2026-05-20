@@ -1,0 +1,7 @@
+flask
+flasgger
+groq
+python-dotenv
+mangum
+requests
+beautifulsoup4
